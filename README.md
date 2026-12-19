@@ -41,4 +41,22 @@
   </a>
 </p>
 
+---
+
+## 📊 GitHub Statistics
+
+<p align="center">
+  <img
+    src="https://github-readme-stats.vercel.app/api?username=Kamol-Mahato&show_icons=true&theme=tokyonight&hide_border=true"
+    alt="Kamol's GitHub Stats"
+  />
+</p>
+
+<p align="center">
+  <img
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=Kamol-Mahato&layout=compact&theme=tokyonight&hide_border=true"
+    alt="Top Languages"
+  />
+</p>
+
 
