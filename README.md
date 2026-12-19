@@ -20,11 +20,25 @@
 - Working with full-stack technologies.
 - Focused on clean code, security and performance.
 
-### 🛠️ Technologies
 
-- Next.js
-- TypeScript
-- React
-- PostgreSQL
-- Prisma
+<h3 align="left">🛠️ Tech Stack</h3>
+
+<p align="left">
+  <a href="https://nextjs.org/" target="_blank">
+    <img src="https://skillicons.dev/icons?i=nextjs" width="45" height="45" alt="Next.js" />
+  </a>
+  <a href="https://www.typescriptlang.org/" target="_blank">
+    <img src="https://skillicons.dev/icons?i=ts" width="45" height="45" alt="TypeScript" />
+  </a>
+  <a href="https://react.dev/" target="_blank">
+    <img src="https://skillicons.dev/icons?i=react" width="45" height="45" alt="React" />
+  </a>
+  <a href="https://www.postgresql.org/" target="_blank">
+    <img src="https://skillicons.dev/icons?i=postgres" width="45" height="45" alt="PostgreSQL" />
+  </a>
+  <a href="https://www.prisma.io/" target="_blank">
+    <img src="https://skillicons.dev/icons?i=prisma" width="45" height="45" alt="Prisma" />
+  </a>
+</p>
+
 
