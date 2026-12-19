@@ -71,4 +71,16 @@
   />
 </p>
 
+---
+
+## 🐍 My GitHub Contribution Snake
+
+<p align="center">
+  <img
+    src="https://raw.githubusercontent.com/Kamol-Mahato/Kamol-Mahato/output/github-contribution-grid-snake.svg"
+    alt="GitHub Contribution Snake"
+    width="100%"
+  />
+</p>
+
 
