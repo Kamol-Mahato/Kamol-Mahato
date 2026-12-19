@@ -21,6 +21,14 @@
 
 ---
 
+<p align="center">
+  <img
+    src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=22C55E&center=true&vCenter=true&width=650&lines=Full-Stack+Web+Developer;Building+with+Next.js+%26+TypeScript;Founder+of+Farmer+Kamol;Learning+and+Building+Every+Day"
+    alt="Typing SVG"
+  />
+</p>
+
+
 ### 👨‍💻 About Me
 
 - Building and maintaining Farmer Kamol.
