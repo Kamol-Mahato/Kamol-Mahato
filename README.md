@@ -1,16 +1,30 @@
-## Hi there 👋
 
-<!--
-**Kamol-Mahato/Kamol-Mahato** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<h1 align="center">Hi, I'm Kamol Mahato 👋</h1>
 
-Here are some ideas to get you started:
+<h3 align="center">Full-Stack Web Developer | Founder of Farmer Kamol</h3>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<p align="center">
+  Building modern web applications with Next.js, TypeScript and PostgreSQL.
+</p>
+
+<p align="center">
+  🌐 <a href="https://farmerkamol.com">Farmer Kamol</a>
+</p>
+
+---
+
+### 👨‍💻 About Me
+
+- Building and maintaining Farmer Kamol.
+- Interested in modern web application development.
+- Working with full-stack technologies.
+- Focused on clean code, security and performance.
+
+### 🛠️ Technologies
+
+- Next.js
+- TypeScript
+- React
+- PostgreSQL
+- Prisma
+
