@@ -1,4 +1,12 @@
 
+<p align="center">
+  <img
+    src="https://raw.githubusercontent.com/Kamol-Mahato/Kamol-Mahato/main/assets/banner.svg"
+    alt="Kamol Mahato - Full Stack Developer"
+    width="100%"
+  />
+</p>
+
 <h1 align="center">Hi, I'm Kamol Mahato 👋</h1>
 
 <h3 align="center">Full-Stack Web Developer | Founder of Farmer Kamol</h3>
